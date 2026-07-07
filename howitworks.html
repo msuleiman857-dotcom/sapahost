@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>How It Works — SapaHost</title>
+<meta name="description" content="How SapaHost works: sign up, get a virtual USD account, receive crypto or fiat payments, auto-convert, and withdraw to your local bank.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="container nav-inner">
+    <a href="index.html" class="brand" aria-label="SapaHost home">
+      <svg class="brand-mark" viewBox="0 0 34 34" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <rect width="34" height="34" rx="9"/>
+        <path d="M22 12.5c-1-1.4-2.7-2-4.6-2-2.7 0-4.4 1.2-4.4 3s1.6 2.4 4.2 2.8c3.3.5 5.3 1.4 5.3 4 0 2.3-2 3.9-5.1 3.9-2.3 0-4.3-.8-5.6-2.3" stroke-width="2" stroke-linecap="round"/>
+        <circle cx="24.5" cy="10" r="1.6" fill="#d4d44d" stroke="none"/>
+      </svg>
+      <span class="brand-name">Sapa<b>Host</b></span>
+    </a>
+    <nav class="nav-links" id="navLinks" aria-label="Primary">
+      <a href="index.html" data-page="index.html" title="Home — the SapaHost overview">Home</a>
+      <a href="features.html" data-page="features.html" title="Features — virtual USD accounts, multi-currency wallet, instant conversion and more">Features</a>
+      <a href="howitworks.html" data-page="howitworks.html" title="How it works — from getting paid to landing in your bank, step by step">How It Works</a>
+      <a href="security.html" data-page="security.html" title="Security — KYC verification, monitoring and compliance">Security</a>
+    </nav>
+    <div class="nav-actions">
+      <span class="nav-soon"><span class="dot"></span> Android app · Coming soon</span>
+      <a href="index.html#waitlist" class="btn btn-primary">Get early access</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ================= PAGE HERO ================= -->
+<section class="page-hero">
+  <div class="container">
+    <div class="reveal is-visible" style="max-width:720px">
+      <span class="eyebrow">How it works</span>
+      <h1 style="margin-top:.5em">Five steps between "invoice sent" and "money's in the bank."</h1>
+      <p class="lede">This is the real sequence — the order actually matters, because each step is what unlocks the next one.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= STEPS ================= -->
+<section class="section-tight">
+  <div class="container" style="max-width:760px">
+    <div class="steps reveal">
+
+      <div class="step">
+        <div class="step-index">01</div>
+        <div class="step-body">
+          <span class="step-tag">Sign up &amp; verify</span>
+          <h3>Create your account and confirm who you are</h3>
+          <p>Register with your email and a government ID. A short liveness check (a selfie, basically) confirms it's really you — this is the KYC step that keeps the whole network safe.</p>
+        </div>
+      </div>
+
+      <div class="step">
+        <div class="step-index">02</div>
+        <div class="step-body">
+          <span class="step-tag">Get your account</span>
+          <h3>Your virtual USD account generates instantly</h3>
+          <p>The moment you're verified, SapaHost issues you a real USD account number and routing details — no U.S. address, employer sponsorship, or existing bank relationship needed.</p>
+        </div>
+      </div>
+
+      <div class="step">
+        <div class="step-index">03</div>
+        <div class="step-body">
+          <span class="step-tag">Get paid</span>
+          <h3>Share your details — and receive the payment</h3>
+          <p>Send your account number to a client or employer for a USD payment, or share your wallet address if they'd rather pay in BTC or USDT. Either way, it lands in SapaHost.</p>
+        </div>
+      </div>
+
+      <div class="step">
+        <div class="step-index">04</div>
+        <div class="step-body">
+          <span class="step-tag">Auto-convert</span>
+          <h3>Crypto and foreign fiat settle into your balance</h3>
+          <p>Crypto payments convert to your USD balance at a visible market rate. Prefer to hold it in crypto or USD a little longer? You choose when conversion happens.</p>
+        </div>
+      </div>
+
+      <div class="step">
+        <div class="step-index">05</div>
+        <div class="step-body">
+          <span class="step-tag">Withdraw</span>
+          <h3>Link your local bank and cash out</h3>
+          <p>Connect your Nigerian, Kenyan, Ghanaian or South African bank account once. From then on, move money to your local currency in minutes, whenever you need it.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= FLOW DIAGRAM ================= -->
+<section class="section alt">
+  <div class="container">
+    <div class="section-head center reveal" style="margin-left:auto;margin-right:auto">
+      <span class="eyebrow">The route your money takes</span>
+      <h2 style="margin-top:.5em">Client to bank, without a middleman corridor.</h2>
+    </div>
+    <div class="reveal" style="overflow-x:auto">
+      <svg viewBox="0 0 900 200" width="100%" style="min-width:640px">
+        <defs>
+          <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="var(--gold-dark)"/></marker>
+        </defs>
+        <g font-family="IBM Plex Mono" font-size="12" fill="var(--ink)">
+          <rect x="20" y="70" width="150" height="60" rx="12" fill="var(--ink)"/>
+          <text x="95" y="105" text-anchor="middle" fill="#fff">Global client</text>
+
+          <path d="M170 100 H 260" stroke="var(--gold-dark)" stroke-width="2" marker-end="url(#arrow)"/>
+
+          <rect x="260" y="70" width="170" height="60" rx="12" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.5"/>
+          <text x="345" y="100" text-anchor="middle">Virtual USD</text>
+          <text x="345" y="116" text-anchor="middle">account / wallet</text>
+
+          <path d="M430 100 H 520" stroke="var(--gold-dark)" stroke-width="2" marker-end="url(#arrow)"/>
+
+          <rect x="520" y="70" width="150" height="60" rx="12" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.5"/>
+          <text x="595" y="100" text-anchor="middle">Auto-convert</text>
+          <text x="595" y="116" text-anchor="middle">engine</text>
+
+          <path d="M670 100 H 750" stroke="var(--gold-dark)" stroke-width="2" marker-end="url(#arrow)"/>
+
+          <rect x="750" y="70" width="130" height="60" rx="12" fill="var(--gold)"/>
+          <text x="815" y="100" text-anchor="middle">Your local</text>
+          <text x="815" y="116" text-anchor="middle">bank</text>
+        </g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FAQ ================= -->
+<section class="section">
+  <div class="container" style="max-width:760px">
+    <div class="section-head reveal">
+      <span class="eyebrow">Common questions</span>
+      <h2 style="margin-top:.5em">About the process</h2>
+    </div>
+    <div class="reveal">
+
+      <div class="accordion-item">
+        <button class="accordion-trigger" aria-expanded="false">
+          How long does a payment actually take to arrive?
+          <span class="plus"></span>
+        </button>
+        <div class="accordion-panel"><p>Once a client's payment reaches your virtual USD account, it's available immediately. Bank withdrawals to your local account typically clear within minutes, depending on your bank's own processing time.</p></div>
+      </div>
+
+      <div class="accordion-item">
+        <button class="accordion-trigger" aria-expanded="false">
+          What if my client only pays in crypto?
+          <span class="plus"></span>
+        </button>
+        <div class="accordion-panel"><p>That's exactly what the crypto rail is for. Share your BTC or USDT address instead of your account number, and the payment auto-converts to your USD balance at a visible rate once it confirms on-chain.</p></div>
+      </div>
+
+      <div class="accordion-item">
+        <button class="accordion-trigger" aria-expanded="false">
+          Can I keep my balance in USD instead of converting right away?
+          <span class="plus"></span>
+        </button>
+        <div class="accordion-panel"><p>Yes. Conversion to your local currency only happens when you choose to withdraw. Until then, your balance simply sits in your virtual USD account.</p></div>
+      </div>
+
+      <div class="accordion-item">
+        <button class="accordion-trigger" aria-expanded="false">
+          Which banks can I link for withdrawals?
+          <span class="plus"></span>
+        </button>
+        <div class="accordion-panel"><p>At launch, SapaHost supports linking major banks across Nigeria, Kenya, Ghana and South Africa, with more countries being added as we roll out.</p></div>
+      </div>
+
+      <div class="accordion-item">
+        <button class="accordion-trigger" aria-expanded="false">
+          What happens if I lose access to my account?
+          <span class="plus"></span>
+        </button>
+        <div class="accordion-panel"><p>Because every account is tied to a verified identity, recovery goes through an identity re-check rather than a simple password reset — your funds stay tied to you, not just a login.</p></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= CTA ================= -->
+<section class="section on-dark" id="waitlist">
+  <div class="container">
+    <div class="two-col">
+      <div class="reveal">
+        <span class="eyebrow on-dark">Early access</span>
+        <h2 style="margin-top:.5em">Ready to skip the wire transfer?</h2>
+        <p class="lede">Join the waitlist and we'll email you the moment SapaHost opens in your country.</p>
+      </div>
+      <div class="reveal" style="transition-delay:.1s">
+        <form class="waitlist" data-waitlist-form>
+          <input type="email" placeholder="you@email.com" required aria-label="Email address">
+          <button type="submit" class="btn btn-primary">Notify me</button>
+        </form>
+        <div class="form-success"><span>✓</span> You're on the list — we'll be in touch.</div>
+        <p class="waitlist-note">No spam. Just one email when access opens in your country.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container footer-top">
+    <div class="footer-brand">
+      <a href="index.html" class="brand" aria-label="SapaHost home">
+        <svg class="brand-mark" viewBox="0 0 34 34" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect width="34" height="34" rx="9"/>
+          <path d="M22 12.5c-1-1.4-2.7-2-4.6-2-2.7 0-4.4 1.2-4.4 3s1.6 2.4 4.2 2.8c3.3.5 5.3 1.4 5.3 4 0 2.3-2 3.9-5.1 3.9-2.3 0-4.3-.8-5.6-2.3" stroke="var(--gold)" stroke-width="2" stroke-linecap="round"/>
+          <circle cx="24.5" cy="10" r="1.6" fill="#d4d44d"/>
+        </svg>
+        <span class="brand-name" style="color:#fff">Sapa<b style="color:var(--gold)">Host</b></span>
+      </a>
+      <p style="margin-top:16px">A virtual USD account for every African remote worker and business getting paid from abroad.</p>
+      <div class="footer-social">
+        <a href="#" aria-label="SapaHost on X"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 3l7.5 9.5L3.4 21h2.3l6-6.7 4.6 6.7H21l-8-10.2L20.2 3h-2.3l-5.6 6.2L7.6 3H3z"/></svg></a>
+        <a href="#" aria-label="SapaHost on LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5C4.98 4.9 3.9 6 2.5 6S0 4.9 0 3.5 1.1 1 2.5 1s2.48 1.1 2.48 2.5zM.4 8.5h4.2V23H.4V8.5zM8 8.5h4v2h.06c.56-1 1.9-2.1 3.9-2.1 4.2 0 5 2.7 5 6.3V23h-4.2v-6.9c0-1.6 0-3.8-2.3-3.8-2.3 0-2.7 1.8-2.7 3.7V23H8V8.5z"/></svg></a>
+        <a href="#" aria-label="SapaHost on Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></a>
+      </div>
+    </div>
+    <div>
+      <h4>Product</h4>
+      <ul class="footer-links">
+        <li><a href="features.html">Features</a></li>
+        <li><a href="howitworks.html">How it works</a></li>
+        <li><a href="security.html">Security</a></li>
+        <li><a href="index.html#waitlist">Get early access</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Company</h4>
+      <ul class="footer-links">
+        <li><a href="#">About</a></li>
+        <li><a href="#">Careers</a></li>
+        <li><a href="#">Blog</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Legal</h4>
+      <ul class="footer-links">
+        <li><a href="#">Terms of service</a></li>
+        <li><a href="#">Privacy policy</a></li>
+        <li><a href="#">Compliance</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© 2026 SapaHost. All rights reserved.</span>
+    <span class="footer-legal"><a href="#">Status</a><a href="#">Sitemap</a></span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
